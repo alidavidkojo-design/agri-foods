@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri Foods</title>
+    <meta name="description" content="Agri Foods - Your trusted source for fresh and organic produce">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/qw.jpeg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link  rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<script src="js/script.js"></script>
+<body>
+    <header class="header">
+        <nav class="logo">
+            <img src="images/qw.jpeg" alt="Agri Foods Logo" loading="lazy">
+            <h1>Agri Foods</h1>
+        </nav>
+        <nav class="nav">
+            <!-- <a href="#index">Home</a> -->
+            <a href="#products">Farm Produce </a>
+            <a href="shop.html" target="_blank">Store</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+        </nav>
+        <button class="cart-btn" data-cart-open aria-label="Open cart">
+            Cart <span class="badge" data-cart-count>0</span>
+        </button>
+    </header>
+    <main>
+        <!-- <section class="hero"> -->
+            <!--<div class="hero-content">
+                <h2>Fresh and Organic Produce</h2>
+                <p>Discover the best selection of fresh fruits and vegetables, sourced directly from local farms.</p>
+                <a href="shop.html" class="btn">Shop Now</a>
+            </div> -->
+            <!-- <div class="pics">
+                    <video src="images/fresh.mp4" controls autoplay muted loop playinline>
+                    </video>
+            </div>
+            <div class="hero-content">
+                <h2>Fresh and Organic Produce</h2>
+                <p>Discover the best selection of fresh fruits, vegetables, and farm-raised animal products, sourced directly from local farms.</p>
+                <a href="shop.html" class="btn" target="_blank">Shop Now</a>
+            </div> -->
+
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Fresh and Organic Produce</h2>
+                    <p>Discover the best selection of fresh fruits, vegetables, and farm-raised animal products, sourced directly from local farms.</p>
+                    <a href="shop.html" class="btn" target="_blank">Shop Now</a>
+                </div>
+
+                <div class="pics">
+                    <video src="images/fresh.mp4" autoplay muted loop playsinline></video>
+                </div>
+            </section>
+
+        <!--</section> -->
+        <section class="products" id="products"> 
+            <div class="section-header"> 
+                <h2>Our Produce</h2>
+            </div>
+             <div class="product-grid">
+                <div class="product-card">
+                    <img src="images/bv.jpeg" alt="Harvest Peppers" loading="lazy">
+                    <h3>Fresh Peppers</h3>
+                    <p class="price">Gh¢30.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="1">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/ds.jpeg" alt="Organic Carrots" loading="lazy">
+                    <h3>Fresh Carrots</h3>
+                    <p class="price">Gh¢26.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="2">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/fs.jpeg" alt="Fishes" loading="lazy">
+                    <h3>Fresh Red Fish</h3>
+                    <p class="price">Gh¢70.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="3">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/oi.jpeg" alt="Crabs" loading="lazy">
+                    <h3> Fresh Sea Crab</h3>
+                    <p class="price">Gh¢55.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="4">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/po.jpeg" alt="Tomatoes" loading="lazy">
+                    <h3>Fresh Tomatoes</h3>
+                    <p class="price">Gh¢25.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="5">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+        <section class="products">
+            <div class="section-header"> 
+                <h2>New Produce</h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="images/qa.jpeg" alt="Bananas" loading="lazy">
+                    <h3>Sweet Bananas</h3>
+                    <p class="price">Gh¢15.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="6">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/rt.jpeg" alt="Coconuts" loading="lazy">
+                    <h3>Fresh Coconuts</h3>
+                    <p class="price">Gh¢8.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="7">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/sd.jpeg" alt="Cocoyams" loading="lazy">
+                    <h3>Fresh Cocoyams</h3>
+                    <p class="price">Gh¢18.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="8">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/vv.jpeg" alt="Onions" loading="lazy">
+                    <h3>Fresh Onions</h3>
+                    <p class="price">Gh¢22.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="9">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/yt.jpeg" alt="Cassava" loading="lazy">
+                    <h3>Fresh Cassava</h3>
+                    <p class="price">Gh¢10.00 / kg</p>
+                    <button class="add-to-cart-btn" data-product-id="10">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+        <section class="about" id="about">
+            <h2>About Us</h2>
+            <p>Agri Foods is committed to providing the freshest and highest quality organic produce. We work closely with local farmers to ensure that our customers receive the best products available.</p>
+            <div class="abt">
+                <div>
+                    <div>
+                        <h3>Visiting Farms</h3>
+                        <p>We visit local farms to understand the growing process and ensure the quality of our produce.</p>
+                    </div>
+                    <div>
+                        <img src="images/to.jpeg" alt="Visiting Farms" loading="lazy">
+                    </div>
+                </div>
+                <div>
+                    <div>
+                        <h3>Preservation</h3>
+                        <p>We focus on preserving the freshness and nutritional value of our produce through sustainable practices.</p>
+                    </div>
+                    <div>
+                        <img src="images/prs.jpeg" alt="Preservation" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <form class="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <section class="footer-top">
+            <div class="locate ">
+                <h4>Locate Us At</h4>
+                <address>
+                    <p>Tema, Community 19</p>
+                    <p>654 - Prah Road</p>
+                    <p>Accra, Ghana</p>
+                </address>
+                <p>We operate on weekdays from <time datetime="09:00">9 AM</time> to <time datetime="06:00">6 PM</time>.</p>
+                <p>We operate on weekends from <time datetime="01:00">1 PM</time> to <time datetime="06:00">6 PM</time>.</p>
+            </div>
+            <div class="social-icons">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="self-link">
+                <a href="/">Top ↥</a>
+                <a href="shop.html">Store</a>
+                <a href="#contact">Contact</a>
+                <a href="#about">About Us</a>
+            </div>
+        </section>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Agri Foods. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

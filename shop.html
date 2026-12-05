@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri Foods</title>
+    <meta name="description" content="Agri Foods - Your trusted source for fresh and organic produce">
+    <link rel="icon" href="images/qw.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link  rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<script src="js/script.js"></script>
+<body>
+    <header class="header">
+        <nav class="logo">
+            <img src="images/qw.jpeg" alt="Agri Foods Logo" loading="lazy">
+            <h1>Agri Foods</h1>
+        </nav>
+        <nav class="nav">
+            <a href="index.html">Home</a> 
+
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+        </nav>
+        <button class="cart-btn" data-cart-open aria-label="Open cart">
+            Cart <span class="badge" data-cart-count>0</span>
+        </button>
+    </header>
+    <main>
+        <!-- Category Filter Buttons (Optional, works with JS below) -->
+        <div class="category-tabs">
+        <!-- <button class="filter-btn active" data-filter="all">All Products</button> -->
+        <button class="filter-btn" data-filter="crops"><a href="#crops">Fresh Crops & Vegetables</a></button>
+        <button class="filter-btn" data-filter="animals"><a href="#animals">Seafood, Meat & Animal Produce</a></button>
+        </div>
+
+        <!-- Section 1: Crops -->
+        <section class="products" data-category="crops" id="crops">
+            <div class="section-header">
+                <h2>Fresh Crops & Vegetables</h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                <img src="images/uy.jpeg" alt="Sugarcane">
+                <h3>Fresh Sugarcane</h3>
+                <p class="price">Gh¢10.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="1">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/bv.jpeg" alt="Fresh Peppers">
+                <h3>Fresh Peppers</h3>
+                <p class="price">Gh¢30.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="2">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/cc.jpeg" alt="Organic Cabbage">
+                <h3>Fresh Cabbage</h3>
+                <p class="price">Gh¢15.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="3">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/gh.jpeg" alt="Organic Maize">
+                <h3>Sweet Corn</h3>
+                <p class="price">Gh¢12.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="4">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/jh.jpeg" alt="Organic Mangoes">
+                <h3>Freh Mangoes</h3>
+                <p class="price">Gh¢20.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="5">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="products" data-category="crops" >
+            <div class="section-header">
+                <h2>Fresh Crops & Vegetables</h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                <img src="images/ytr.jpeg" alt="Organic Pineapples">
+                <h3>Sweet Pineapples</h3>
+                <p class="price">Gh¢12.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="6">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/ds.jpeg" alt="Organic Carrots">
+                <h3>Fresh Carrots</h3>
+                <p class="price">Gh¢26.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="7">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/bvbv.jpeg" alt="Organic Oranges">
+                <h3>Sweet Oranges</h3>
+                <p class="price">Gh¢15.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="8">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/yt.jpeg" alt="Cassava">
+                <h3>Fresh Cassava</h3>
+                <p class="price">Gh¢10.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="9">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/vv.jpeg" alt="Organic Onions">
+                <h3>Fresh Onions</h3>
+                <p class="price">Gh¢22.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="10">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="products" data-category="crops" >
+            <div class="section-header">
+                <h2>Fresh Crops & Vegetables</h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                <img src="images/sd.jpeg" alt="Organic Cocoyams">
+                <h3>Fresh Cocoyam</h3>
+                <p class="price">Gh¢18.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="21">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/xc.jpeg" alt="Organic Garlic">
+                <h3>Fresh Garlic</h3>
+                <p class="price">Gh¢45.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="22">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/cv.jpeg" alt="Organic Okro">
+                <h3>Fresh Okro</h3>
+                <p class="price">Gh¢18.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="23">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/po.jpeg" alt="Tomatoes">
+                <h3>Fresh Tomatoes</h3>
+                <p class="price">Gh¢25.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="24">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/rt.jpeg" alt="Coconuts">
+                <h3>Fresh Coconuts</h3>
+                <p class="price">Gh¢8.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="25">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Animal & Seafood Produce -->
+        <section class="products" data-category="animals" id="animals">
+            <div class="section-header">
+                <h2>Seafood, Poultry & Animal Produce</h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                <img src="images/qq.jpeg" alt="Rabbits">
+                <h3>Live Rabbit</h3>
+                <p class="price">Gh¢120.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="11">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/pl.jpeg" alt="Cow">
+                <h3>Live Cattle</h3>
+                <p class="price">Gh¢16,000.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="12">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/oi.jpeg" alt="Fresh Crab">
+                <h3>Fresh Crab</h3>
+                <p class="price">Gh¢55.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="13">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/opt1.jpeg" alt="Octopus">
+                <h3>Fresh Octopus</h3>
+                <p class="price">Gh¢70.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="14">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/shr.jpeg" alt="Fresh Shrimps">
+                <h3>Fresh Shrimp</h3>
+                <p class="price">Gh¢90.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="15">Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="products" data-category="animals" >
+            <div class="section-header">
+                <h2>Seafood, Poultry & Animal Produce</h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                <img src="images/fs.jpeg" alt="Fresh Fishes">
+                <h3>Fresh Red Fish</h3>
+                <p class="price">Gh¢70.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="16">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/khj.jpeg" alt="Goat">
+                <h3>Live Goat</h3>
+                <p class="price">Gh¢1,200.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="17">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/gg.jpeg" alt="Fresh Tilapia">
+                <h3>Fresh Tilapia</h3>
+                <p class="price">Gh¢45.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="18">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/kk.jpeg" alt="Hens">
+                <h3>Live Layer Hen</h3>
+                <p class="price">Gh¢90.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="19">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                <img src="images/egg.jpeg" alt="Fresh Eggs">
+                <h3>Farm Fresh Eggs</h3>
+                <p class="price">Gh¢55.00 / kg</p>
+                <button class="add-to-cart-btn" data-product-id="20">Add to Cart</button>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <section class="footer-top">
+            <div class="locate ">
+                <h4>Locate Us At</h4>
+                <address>
+                    <p>Tema, Community 19</p>
+                    <p>654 - Prah Road</p>
+                    <p>Accra, Ghana</p>
+                </address>
+                <p>We operate on weekdays from <time datetime="09:00">9 AM</time> to <time datetime="06:00">6 PM</time>.</p>
+                <p>We operate on weekends from <time datetime="01:00">1 PM</time> to <time datetime="06:00">6 PM</time>.</p>
+            </div>
+            <div class="social-icons">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="self-link">
+                <!-- <a href="/">Top ↥</a> -->
+                <a href="index.html">Home</a>
+                <a href="#crops">Fresh Crops & Vegetables</a>
+                <a href="#animals">Seafood, Meat & Animal Produce</a>
+                <!-- <a href="#contact">Contact</a>
+                <a href="#about">About Us</a> -->
+            </div>
+        </section>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Agri Foods. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
